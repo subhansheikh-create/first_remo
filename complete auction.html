@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auction Table - Live Auction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+            background-color: white;
+        }
+
+        .product-card:hover {
+            transform: scale(1.03);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+        }
+
+        .product-category {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+
+        .product-title {
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .product-price {
+            font-weight: bold;
+            margin-top: 5px;
+            margin-bottom: 10px;
+        }
+
+        .btn-bid {
+            background-color: #007bff;
+            color: white;
+            width: 100%;
+        }
+
+        .btn-bid:hover {
+            background-color: #0056b3;
+        }
+
+        /* .navbar, .footer {
+            background-color: white;
+        }
+
+        .footer {
+            padding: 30px 0;
+        } */
+    </style>
+</head>
+
+<body>
+    <!-- Main Header -->
+    <header class="main-header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+
+                <!-- Brand -->
+                <a class="navbar-brand" href="#">Auction Table</a>
+
+                <!-- Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navbar Items -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+
+                        <!-- Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="gallery.html" id="categoryDropdown" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Category
+                            </a>
+
+                            <ul class="dropdown-menu" aria-labelledby="categoryDropdown">
+                                <li><a class="dropdown-item" href="gallery.html">All item</a></li>
+                                <li><a class="dropdown-item" href="cars.html">Car</a></li>
+                                <li><a class="dropdown-item" href="painting.html">Painting</a></li>
+                                <li><a class="dropdown-item" href="furniture.html">Antique Furniture</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact us</a>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="complete auction.html">Completed Auctions</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html">Login</a>
+
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Auction Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-4">
+                <h2>Live Auctions</h2>
+                <p>Place your bid on these items! Login to bid as a user.</p>
+            </div>
+
+            <div class="row">
+                <!-- 12 Cards -->
+                <!-- Card Template -->
+                <!-- Repeat for 12 products -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/CARS_IMG/car_1.jpeg" alt="Product 1" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">MG (MORRIS GARAGES)</div>
+                            <h5 class="product-title">A long sweeping bonnet with a prominent chrome vertical-slat
+                                grille and premium car</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$1,000,000</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: SUBHAN</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat similar 11 more cards -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/CARS_IMG/car_2.jpeg" alt="Product 2" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">ROLLS-ROYCE PHANTOM
+                            </div>
+                            <h5 class="product-title">This is a pre-war Rolls-Royce luxury saloon, most likely a Phantom
+                                III built between 1936–1939.</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">990,000</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Ali</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/FURNITURE_IMG/Furniture_1.jpeg" alt="Product 3" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">ROYAL BAROQUE ROUND BED
+
+                            </div>
+                            <h5 class="product-title">This is an ultra-luxury Baroque-style round bed, inspired by
+                                European palace furniture from the 17th–18th century.</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$6,000</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Hamza </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/FURNITURE_IMG/Furniture_2.jpg" alt="Product 4" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">ROCOCO CHAISE LOUNGE
+
+                            </div>
+                            <h5 class="product-title">This is a luxury Baroque–Rococo style chaise lounge, inspired by
+                                18th-century European royal furniture used in palaces and aristocratic homes.</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$4,000</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Saad</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add remaining 8 cards similarly -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/PAINTING_IMG/Painting_1.jpg" alt="Product 5" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">AUTUMN STILLNESS BY THE RIVER
+
+                            </div>
+                            <h5 class="product-title">A serene pastoral landscape capturing the quiet beauty of an
+                                autumn riverside. Soft, warm tones bathe the scene as bare-branched trees</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$3,200</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Ayan</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/PAINTING_IMG/Painting_2.jpg" alt="Product 6" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">EARTH’S SILENT LAYERS
+                            </div>
+                            <h5 class="product-title">An evocative abstract composition inspired by natural rock
+                                formations and the passage of geological time. Rich layers of ochre, rust, ivory, and
+                                muted greens flow</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">
+                                    $2,800</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Zain</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/CARS_IMG/car_3.jpeg" alt="Product 7" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">MERCEDES-BENZ CABRIOLET
+
+                            </div>
+                            <h5 class="product-title">This is a pre-World War II Mercedes-Benz luxury sports cabriolet,
+                                famous for its elegance, power, and craftsmanship. Key visual clues include</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$4,000,000</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Ahmed</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/FURNITURE_IMG/Furniture_3.jpg" alt="Product 8" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">ANTIQUE-STYLE ROTARY DESK TELEPHONE
+
+                            </div>
+                            <h5 class="product-title">This is a vintage-inspired rotary desk telephone, modeled after
+                                early 20th-century European and American telephones (circa 1900–1930).</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$60</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Khizer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/PAINTING_IMG/Painting_3.jpg" alt="Product 9" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">HARMONY IN A QUIET CHAMBER
+
+                            </div>
+                            <h5 class="product-title">A refined interior scene portraying a young woman seated at a
+                                keyboard instrument, captured in a moment of calm poise and domestic elegance.</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$18,500</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Bilal</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/CARS_IMG/car_4.jpeg" alt="Product 10" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">BRASS-ERA TOURING
+
+                            </div>
+                            <h5 class="product-title">This is a pre-World War II Mercedes-Benz luxury sports cabriolet,
+                                famous for its elegance, power, and craftsmanship. Key visual clues include</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$1,500,000</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Raza</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 11 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/FURNITURE_IMG/Furniture_4.jpg" alt="Product 11" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">ROYAL BAROQUE ARMCHAIR
+
+                            </div>
+                            <h5 class="product-title">This is an opulent Baroque-style armchair, inspired by European
+                                royal palace furniture of the 17th–18th centuries.</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$2,500</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Daniyal</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 12 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <img src="images/PAINTING_IMG/Painting_4.jpg" alt="Product 12" class="product-img">
+                        <div class="product-info">
+                            <div class="product-category">BALCONY GAZE
+
+                            </div>
+                            <h5 class="product-title">Oil on canvas, framed. A solitary figure stands with his back to
+                                the viewer on a Parisian balcony, gazing out over a quiet, sunlit street.</h5>
+                            <div class="product-price">Current Bid: $<span class="bid-price">$250</span></div>
+                            <button class="btn btn-bid" onclick="placeBid(this)">Place Bid + $10</button>
+                            <div class="mt-2 text-muted bid-user">Highest Bid by: Asad</div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h4>About Auction Table</h4>
+                        <p>“We offer a curated selection of premium electronics, artworks, and furniture crafted for
+                            quality and ready for bidding.”</p>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/" class="social-icon" target="_blank"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://x.com/" class="social-icon" target="_blank"><i
+                                    class="fab fa-twitter"></i></a>
+                            <a href="https://www.instagram.com/" class="social-icon" target="_blank"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://www.pinterest.com/" class="social-icon" target="_blank"><i
+                                    class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h4>Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="gallery.html">Category</a></li <li><a href="login.html">Login</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h4>Categories</h4>
+                        <ul class="footer-links">
+                            <li><a href="gallery.html">All item</a></li>
+                            <li><a href="cars.html">Cars</a></li>
+                            <li><a href="cars.html">Paintings</a></li>
+                            <li><a href="furniture.html">Antique furniture</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="footer-widget">
+                        <h4>Contact </h4>
+                        <ul class="footer-links">
+                            <li><i class="fas fa-map-marker-alt me-2"></i> Aptech Shahrah e Faisal near the Lal Kothi
+                                Bus Stop KARACHI</li>
+                            <li><i class="fas fa-phone-alt me-2"></i>0303-2869368</li>
+                            <li><i class="fas fa-envelope me-2"></i>Auctiontable7@gmail.com</li>
+                            <li><i class="fas fa-clock me-2"></i> Mon-fri: 9am-9pm</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="copyright">
+                <p>&copy; 2024 & 2025 Copyright:Auction Table</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        let currentUser = null;
+
+        // Dummy login
+        document.getElementById('login-btn').addEventListener('click', function () {
+            const username = prompt("Enter your username to login:");
+            if (username) {
+                currentUser = username;
+                document.getElementById('login-btn').classList.add('d-none');
+                const userInfo = document.getElementById('user-info');
+                userInfo.classList.remove('d-none');
+                userInfo.querySelector('span').textContent = "Logged in as: " + username;
+            }
+        });
+
+        // Bid function
+        function placeBid(button) {
+            if (!currentUser) {
+                alert("Please login to place a bid!");
+                return;
+            }
+            let card = button.closest('.product-card');
+            let priceElement = card.querySelector('.bid-price');
+            let userElement = card.querySelector('.bid-user');
+            let currentPrice = parseFloat(priceElement.textContent);
+            currentPrice += 10; // increment by 10
+            priceElement.textContent = currentPrice.toFixed(2);
+            userElement.textContent = "Highest Bid by: " + currentUser;
+            alert(`Bid placed by ${currentUser}! New price: $${currentPrice.toFixed(2)}`);
+        }
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

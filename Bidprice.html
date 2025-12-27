@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auction Table</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+    </head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">Auction Table</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="categoryDropdown" role="button" data-bs-toggle="dropdown">Category</a>
+          <ul class="dropdown-menu" aria-labelledby="categoryDropdown">
+            <li><a class="dropdown-item" href="gallery.html">All Items</a></li>
+            <li><a class="dropdown-item" href="cars.html">Car</a></li>
+            <li><a class="dropdown-item" href="painting.html">Painting</a></li>
+            <li><a class="dropdown-item" href="furniture.html">Antique Furniture</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="completed.html">Completed Auctions</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<section class="py-5">
+        <div class="container">
+            <div class="section-title text-center mb-4">
+                <h2>BID PRICE</h2>
+                <p>Place your bid on these items </p>
+            </div>
+
+   <div class="row g-4">
+
+    
+<!-- CARD 1 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/CARS_IMG/car_1.jpeg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Mercedes-Benz 680 S</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="189000">189000</span>
+      </div>
+      <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$500
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 2 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/CARS_IMG/car_2.jpeg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Classic Roadster</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="145000">145000</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$600
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 3 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/CARS_IMG/car_3.jpeg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Vintage Coupe</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="132000">132000</span>
+      </div>
+     <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$750
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 4 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/CARS_IMG/car_4.jpeg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Antique Sedan</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="118000">118000</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$500
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 5 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/FURNITURE_IMG/Furniture_1.jpeg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Antique Chair</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="4500">4500</span>
+      </div>
+     <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$500
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 6 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/FURNITURE_IMG/Furniture_2.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Vintage Sofa</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="8900">8900</span>
+      </div>
+     <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$500
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 7 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/FURNITURE_IMG/Furniture_3.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Antique Table</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="6700">6700</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$7800
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 8 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/FURNITURE_IMG/Furniture_4.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Royal Cabinet</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="9200">9200</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$6900
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 9 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/PAINTING_IMG/Painting_1.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Classic Painting</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="12000">12000</span>
+      </div>
+     <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$650
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 10 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/PAINTING_IMG/Painting_2.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Abstract Art</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="8400">8400</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$1250
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 11 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/PAINTING_IMG/Painting_3.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Landscape Painting</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="10500">10500</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$1420
+      </button></a>
+    </div>
+  </div>
+</div>
+
+<!-- CARD 12 -->
+<div class="col-lg-3 col-md-6">
+  <div class="product-card">
+    <div class="product-img-container">
+      <img src="images/PAINTING_IMG/Painting_4.jpg" class="product-img">
+    </div>
+    <div class="product-info text-center">
+      <h6 class="product-title">Royal Portrait</h6>
+      <div class="product-price">
+        $<span class="bid-amount" data-base="14800">14800</span>
+      </div>
+    <a href="complete auction.html"><button class="btn btn-primary-custom mt-2 increase-bid">
+        Increase Bid +$300
+      </button></a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-widget">
+                            <h4>About Auction Table</h4>
+                            <p>“We offer a curated selection of premium electronics, artworks, and furniture crafted for
+                                quality and ready for bidding.”</p>
+                            <div class="social-icons">
+                                <a href="https://www.facebook.com/" class="social-icon" target="_blank"><i
+                                        class="fab fa-facebook-f"></i></a>
+                                <a href="https://x.com/" class="social-icon" target="_blank"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.instagram.com/" class="social-icon" target="_blank"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.pinterest.com/" class="social-icon" target="_blank"><i class="fab fa-pinterest"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-widget">
+                            <h4>Quick Links</h4>
+                            <ul class="footer-links">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="gallery.html">Category</a></li
+                                <li><a href="login.html">Login</a></li>
+                                <li><a href="about.html">About Us</a></li>
+                                <li><a href="contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-widget">
+                            <h4>Categories</h4>
+                            <ul class="footer-links">
+                                <li><a href="gallery.html">All item</a></li>
+                                <li><a href="cars.html">Cars</a></li>
+                                <li><a href="cars.html">Paintings</a></li>
+                                <li><a href="furniture.html">Antique furniture</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 mb-4">
+                        <div class="footer-widget">
+                            <h4>Contact </h4>
+                            <ul class="footer-links">
+                                <li><i class="fas fa-map-marker-alt me-2"></i> Aptech Shahrah e Faisal near the Lal Kothi Bus Stop KARACHI</li>
+                                <li><i class="fas fa-phone-alt me-2"></i>0303-2869368</li>
+                                <li><i class="fas fa-envelope me-2"></i>Auctiontable7@gmail.com</li>
+                                <li><i class="fas fa-clock me-2"></i> Mon-fri: 9am-9pm</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="copyright">
+                    <p>&copy; 2024 & 2025 Copyright:Auction Table</p>
+                </div>
+            </div>
+        </footer>
+
+
+</body>
+</html>

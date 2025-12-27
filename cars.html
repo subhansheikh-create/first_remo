@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auction Table</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">Auction Table</a>
+
+                <!-- Toggler -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle active" href="#" id="categoryDropdown" role="button"
+                                data-bs-toggle="dropdown">
+                                Category
+                            </a>
+
+                           <ul class="dropdown-menu" aria-labelledby="categoryDropdown">
+            <li><a class="dropdown-item" href="gallery.html">All Items</a></li>
+            <li><a class="dropdown-item" href="cars.html">Car</a></li>
+            <li><a class="dropdown-item" href="painting.html">Painting</a></li>
+            <li><a class="dropdown-item" href="furniture.html">Antique Furniture</a></li>
+          </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact us</a>
+                        </li>
+        <li class="nav-item"><a class="nav-link" href="complete auction.html">Completed Auctions</a></li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html">Login</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Content -->
+    <section class="py-5">
+        <div class="container">
+
+            <!-- Title -->
+            <div class="section-title">
+                <h2>AUCTION'S CARS</h2>
+                <p>
+                    car is a vehicle that has wheels, carries a small number of passengers, and is moved by an engine or a motor. Cars are also called automobiles or motor vehicles. Trucks and buses are motor vehicles as well. However, trucks and buses are larger than cars, and they carry heavier loads.
+                </p>
+            </div>
+
+          <!-- Filter Buttons -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="category-filters">
+                       <a href="gallery.html"><button class="filter-btn active" data-filter="all">All Items</button></a>
+                        <a href="cars.html"><button class="filter-btn" data-filter="CAR">Cars</button></a>
+                        <a href="painting.html"><button class="filter-btn" data-filter="PAINTINGS">Paintings</button></a>
+                        <a href="furniture.html"><button class="filter-btn" data-filter="FURNITURE">Furniture</button></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="row" id="products-container">
+                <!-- Product 1 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_1.jpeg" class="product-img" alt="CAR 1">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">MG (Morris Garages)</div>
+                            <h5 class="product-title">A long sweeping bonnet with a prominent chrome vertical-slat grille and premium car </h5>
+                            <div class="product-price">$1,000,000</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                                <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_2.jpeg" class="product-img" alt="CAR 2">
+                            <div class="product-badge">HOT</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Rolls-Royce Phantom</div>
+                            <h5 class="product-title">This is a pre-war Rolls-Royce luxury saloon, most likely a Phantom III built between 1936–1939.</h5>
+                            <div class="product-price">990,000</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span class="ms-2">(4.0)</span>
+                            </div>
+
+                            <div class="mt-3">
+                                 <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_3.jpeg" class="product-img" alt="CAR 3">
+                            <div class="product-badge">LIMITED</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Mercedes-Benz Cabriolet </div>
+                            <h5 class="product-title">This is a pre-World War II Mercedes-Benz luxury sports cabriolet, famous for its elegance, power, and craftsmanship. Key visual clues include</h5>
+                            <div class="product-price">$4,000,000 </div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span class="ms-2">(5.0)</span>
+                            </div>
+
+                            <div class="mt-3">
+                                 <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_4.jpeg" class="product-img" alt="CAR 4">
+                            <div class="product-badge">PREMIUM</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category"> Brass-Era Touring</div>
+                            <h5 class="product-title">This is a pre-World War II Mercedes-Benz luxury sports cabriolet, famous for its elegance, power, and craftsmanship. Key visual clues include</h5>
+                            <div class="product-price">$1,500,000</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+
+                            <div class="mt-3">
+                                <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Product 5 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_5.jpg" class="product-img" alt="CAR 1">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Morgan Plus 4</div>
+                            <h5 class="product-title">This is a classic British roadster built by the Morgan Motor Company, famous for producing cars with traditional craftsmanship well into the modern era.</h5>
+                            <div class="product-price">$45,000</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+
+                            <div class="mt-3">
+                                <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!-- Product 6 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_6.jpg" class="product-img" alt="CAR 6">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Porsche 356</div>
+                            <h5 class="product-title">Porsche’s first production car and the foundation of the brand’s identity. The rounded body rear engine vents, compact proportions, and simple chrome bumpers are signature features.</h5>
+                            <div class="product-price">$90,000</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+
+                            <div class="mt-3">
+                          <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Product 7 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_7.jpg" class="product-img" alt="car_7 ">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Ford Model T Touring</div>
+                            <h5 class="product-title">This is an early Ford Model T, the car that changed the world. Introduced in 1908, the Model T made automobiles affordable for ordinary people, not just the wealthy</h5>
+                            <div class="product-price">40,0009</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                                <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- Product 8 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_8.jpg" class="product-img" alt="CAR8">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Packard Twelve  Sedan </div>
+                            <h5 class="product-title">This is a pre-World War II American ultra-luxury automobile from Packard, one of the most prestigious car makers of its era—often mentioned alongside Rolls-Royce and Duesenberg</h5>
+                            <div class="product-price">$400,000</div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                         <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+<!-- Product 9 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_9.jpg" class="product-img" alt="CAR 9">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">MG Y-Type Saloon</div>
+                            <h5 class="product-title">This is a post-war British MG Y-Type, a compact luxury sports saloon that combined traditional craftsmanship with lively MG performance.</h5>
+                            <div class="product-price">$18,000</div>
+
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                                 <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+<!-- Product 10 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_10.jpg" class="product-img" alt="CAR 10">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Mercury Eight</div>
+                            <h5 class="product-title">This car appears to be a classic early-1950s Mercury Eight, famous for its smooth, rounded body lines and heavy chrome grille.</h5>
+                            <div class="product-price">$35,000</div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i> 
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                              <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Product 11 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_11.jpg" class="product-img" alt="CAR 11">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Chevrolet Styleline Deluxe</div>
+                            <h5 class="product-title">The Styleline Deluxe was a very popular post-war American family car, designed for comfort and durability rather than speed.</h5>
+                            <div class="product-price">$35,000</div>S
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                             <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+<!-- Product 12 car -->
+                <div class="col-xl-3 col-lg-4 col-md-6 col-sm-6 mb-4">
+                    <div class="product-card">
+                        <div class="product-img-container">
+                            <img src="images/CARS_IMG/car_12.jpg" class="product-img" alt="CAR 12">
+                            <div class="product-badge">NEW</div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">BMW M4</div>
+                            <h5 class="product-title">The BMW M4 F82 is a high-performance luxury coupe that replaced the M3 Coupe. It is widely praised for its aggressive styling, carbon-fiber roof (to lower the center of gravity), and precision handling.</h5>
+                            <div class="product-price">$70,000</div>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span class="ms-2">(4.5)</span>
+                            </div>
+                            <div class="mt-3">
+                           <a href="Bidprice.html"><button class="btn-primary-custom">BID PRICE</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div> <!-- row end -->
+
+
+
+
+
+
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4>About Auction Table</h4>
+                    <p>"We offer a curated selection of premium electronics, artworks, and furniture ready for bidding."</p>
+                    <div class="social-icons d-flex gap-2">
+                        <a href="#"><i class="fab fa-facebook-f social-icon"></i></a>
+                        <a href="#"><i class="fab fa-twitter social-icon"></i></a>
+                        <a href="#"><i class="fab fa-instagram social-icon"></i></a>
+                        <a href="#"><i class="fab fa-pinterest social-icon"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4>Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="gallery.html?category=paintings">Paintings</a></li>
+                        <li><a href="gallery.html?category=furniture">Antique Furniture</a></li>
+                        <li><a href="gallery.html?category=cars">Cars</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> 1B Khalid Phase 7 Karachi</li>
+                        <li><i class="fas fa-phone-alt me-2"></i> 03786483950</li>
+                        <li><i class="fas fa-envelope me-2"></i> Auctiontable7@gmail.com</li>
+                        <li><i class="fas fa-clock me-2"></i> Mon-Fri: 9am-6pm</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>
